@@ -1,0 +1,79 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: SPAWNER
+        buy: 150000
+        spawnertype: PIG
+      '2':
+        material: SPAWNER
+        buy: 150000
+        spawnertype: COW
+      '3':
+        material: SPAWNER
+        buy: 150000
+        spawnertype: SHEEP
+      '4':
+        material: SPAWNER
+        buy: 150000
+        spawnertype: CHICKEN
+      '5':
+        material: SPAWNER
+        buy: 150000
+        spawnertype: SQUID
+      '6':
+        material: SPAWNER
+        buy: 175000
+        spawnertype: RABBIT
+      '7':
+        material: SPAWNER
+        buy: 200000
+        spawnertype: SILVERFISH
+      '8':
+        material: SPAWNER
+        buy: 200000
+        spawnertype: ENDERMITE
+      '9':
+        material: SPAWNER
+        buy: 275000
+        spawnertype: SPIDER
+      '10':
+        material: SPAWNER
+        buy: 275000
+        spawnertype: CAVE_SPIDER
+      '11':
+        material: SPAWNER
+        buy: 300000
+        spawnertype: ZOMBIE
+      '12':
+        material: SPAWNER
+        buy: 300000
+        spawnertype: SKELETON
+      '13':
+        material: SPAWNER
+        buy: 300000
+        spawnertype: SLIME
+      '14':
+        material: SPAWNER
+        buy: 350000
+        spawnertype: CREEPER
+      '15':
+        material: SPAWNER
+        buy: 450000
+        spawnertype: WITCH
+      '16':
+        material: SPAWNER
+        buy: 500000
+        spawnertype: MAGMA_CUBE
+      '17':
+        material: SPAWNER
+        buy: 650000
+        spawnertype: ZOMBIFIED_PIGLIN
+      '18':
+        material: SPAWNER
+        buy: 800000
+        spawnertype: BLAZE
+      '19':
+        material: SPAWNER
+        buy: 900000
+        spawnertype: ENDERMAN

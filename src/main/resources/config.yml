@@ -1,0 +1,10 @@
+settings:
+  prefix: '&8[&2&lCORVUS&8] '
+  currency-symbol: '$'
+  listings-per-player: 10
+  auction-page-size: 45
+  listing-expiry-days: 0
+  shop-page-size: 45
+  gui:
+    primary: 'DARK_GREEN'
+    accent: 'GOLD'

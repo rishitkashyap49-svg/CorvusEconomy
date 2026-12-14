@@ -1,0 +1,369 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: CHAIN
+        buy: 24
+        sell: 1.2
+      '2':
+        material: FLOWER_POT
+        buy: 84
+        sell: 12.6
+      '3':
+        material: HONEYCOMB_BLOCK
+        buy: 180
+        sell: 9
+      '4':
+        material: JACK_O_LANTERN
+        buy: 24
+        sell: 1.44
+      '5':
+        material: POINTED_DRIPSTONE
+        buy: 12
+        sell: 0.72
+      '6':
+        material: SPORE_BLOSSOM
+        buy: 24
+        sell: 1.44
+      '7':
+        material: BLACK_CANDLE
+        buy: 72
+        sell: 10.8
+      '8':
+        material: BLUE_CANDLE
+        buy: 72
+        sell: 10.8
+      '9':
+        material: BROWN_CANDLE
+        buy: 72
+        sell: 10.8
+      '10':
+        material: CANDLE
+        buy: 72
+        sell: 10.8
+      '11':
+        material: CYAN_CANDLE
+        buy: 72
+        sell: 10.8
+      '12':
+        material: GRAY_CANDLE
+        buy: 72
+        sell: 10.8
+      '13':
+        material: GREEN_CANDLE
+        buy: 72
+        sell: 10.8
+      '14':
+        material: LIGHT_BLUE_CANDLE
+        buy: 72
+        sell: 10.8
+      '15':
+        material: LIGHT_GRAY_CANDLE
+        buy: 72
+        sell: 10.8
+      '16':
+        material: LIME_CANDLE
+        buy: 72
+        sell: 10.8
+      '17':
+        material: MAGENTA_CANDLE
+        buy: 72
+        sell: 10.8
+      '18':
+        material: ORANGE_CANDLE
+        buy: 72
+        sell: 10.8
+      '19':
+        material: PINK_CANDLE
+        buy: 72
+        sell: 10.8
+      '20':
+        material: PURPLE_CANDLE
+        buy: 72
+        sell: 10.8
+      '21':
+        material: RED_CANDLE
+        buy: 72
+        sell: 10.8
+      '22':
+        material: WHITE_CANDLE
+        buy: 72
+        sell: 10.8
+      '23':
+        material: YELLOW_CANDLE
+        buy: 72
+        sell: 10.8
+      '24':
+        material: BRAIN_CORAL
+        buy: 18
+        sell: 0.9
+      '25':
+        material: BRAIN_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '26':
+        material: BRAIN_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '27':
+        material: BUBBLE_CORAL
+        buy: 18
+        sell: 0.9
+      '28':
+        material: BUBBLE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '29':
+        material: BUBBLE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '30':
+        material: DEAD_BRAIN_CORAL
+        buy: 18
+        sell: 0.9
+      '31':
+        material: DEAD_BRAIN_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '32':
+        material: DEAD_BRAIN_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '33':
+        material: DEAD_BUBBLE_CORAL
+        buy: 18
+        sell: 0.9
+      '34':
+        material: DEAD_BUBBLE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '35':
+        material: DEAD_BUBBLE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '36':
+        material: DEAD_FIRE_CORAL
+        buy: 18
+        sell: 0.9
+      '37':
+        material: DEAD_FIRE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '38':
+        material: DEAD_FIRE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '39':
+        material: DEAD_HORN_CORAL
+        buy: 18
+        sell: 0.9
+      '40':
+        material: DEAD_HORN_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '41':
+        material: DEAD_HORN_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '42':
+        material: DEAD_TUBE_CORAL
+        buy: 18
+        sell: 0.9
+      '43':
+        material: DEAD_TUBE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '44':
+        material: DEAD_TUBE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '45':
+        material: FIRE_CORAL
+        buy: 18
+        sell: 0.9
+  page2:
+    items:
+      '46':
+        material: FIRE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '47':
+        material: FIRE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '48':
+        material: HORN_CORAL
+        buy: 18
+        sell: 0.9
+      '49':
+        material: HORN_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '50':
+        material: HORN_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '51':
+        material: TUBE_CORAL
+        buy: 18
+        sell: 0.9
+      '52':
+        material: TUBE_CORAL_BLOCK
+        buy: 24
+        sell: 1.44
+      '53':
+        material: TUBE_CORAL_FAN
+        buy: 18
+        sell: 0.9
+      '54':
+        material: ACACIA_LEAVES
+        buy: 9
+        sell: 0.45
+      '55':
+        material: AZALEA_LEAVES
+        buy: 9
+        sell: 0.45
+      '56':
+        material: BIRCH_LEAVES
+        buy: 9
+        sell: 0.45
+      '57':
+        material: CHERRY_LEAVES
+        buy: 9
+        sell: 0.45
+      '58':
+        material: DARK_OAK_LEAVES
+        buy: 9
+        sell: 0.45
+      '59':
+        material: FLOWERING_AZALEA_LEAVES
+        buy: 9
+        sell: 0.45
+      '60':
+        material: JUNGLE_LEAVES
+        buy: 9
+        sell: 0.45
+      '61':
+        material: OAK_LEAVES
+        buy: 9
+        sell: 0.45
+      '62':
+        material: SPRUCE_LEAVES
+        buy: 9
+        sell: 0.45
+      '63':
+        material: COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '64':
+        material: EXPOSED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '65':
+        material: OXIDIZED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '66':
+        material: SEA_LANTERN
+        buy: 36
+        sell: 1.8
+      '67':
+        material: SHROOMLIGHT
+        buy: 36
+        sell: 5.4
+      '68':
+        material: WEATHERED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '69':
+        material: OCHRE_FROGLIGHT
+        buy: 180
+        sell: 27
+      '70':
+        material: PEARLESCENT_FROGLIGHT
+        buy: 180
+        sell: 27
+      '71':
+        material: VERDANT_FROGLIGHT
+        buy: 180
+        sell: 27
+      '72':
+        material: MANGROVE_LEAVES
+        buy: 9
+        sell: 0.45
+      '73':
+        material: MANGROVE_ROOTS
+        buy: 12
+        sell: 0.72
+      '74':
+        material: MUDDY_MANGROVE_ROOTS
+        buy: 12
+        sell: 0.72
+      '75':
+        material: ACACIA_SAPLING
+        buy: 15
+        sell: 0.75
+      '76':
+        material: AZALEA
+        buy: 75
+        sell: 11.25
+      '77':
+        material: BIRCH_SAPLING
+        buy: 15
+        sell: 0.75
+      '78':
+        material: CHERRY_SAPLING
+        buy: 15
+        sell: 0.75
+      '79':
+        material: DARK_OAK_SAPLING
+        buy: 15
+        sell: 0.75
+      '80':
+        material: FLOWERING_AZALEA
+        buy: 105
+        sell: 15.75
+      '81':
+        material: JUNGLE_SAPLING
+        buy: 15
+        sell: 0.75
+      '82':
+        material: MANGROVE_PROPAGULE
+        buy: 15
+        sell: 0.75
+      '83':
+        material: OAK_SAPLING
+        buy: 15
+        sell: 0.75
+      '84':
+        material: SPRUCE_SAPLING
+        buy: 15
+        sell: 0.75
+      '85':
+        material: ACACIA_HANGING_SIGN
+        buy: 30
+        sell: 1.8
+      '86':
+        material: ACACIA_SIGN
+        buy: 10.5
+        sell: 0.63
+      '87':
+        material: BAMBOO_HANGING_SIGN
+        buy: 30
+        sell: 1.8
+      '88':
+        material: BAMBOO_SIGN
+        buy: 10.5
+        sell: 0.63
+      '89':
+        material: BIRCH_HANGING_SIGN
+        buy: 30
+        sell: 1.8
+      '90':
+        material: BIRCH_SIGN
+        buy: 10.5
+        sell: 0.63
+  page3:
+    items:
+  page4:
+    items:

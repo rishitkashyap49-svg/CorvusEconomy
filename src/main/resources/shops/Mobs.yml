@@ -1,0 +1,60 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: ARROW
+        buy: 18
+      '2':
+        material: BLAZE_POWDER
+        buy: 90
+      '3':
+        material: BLAZE_ROD
+        buy: 180
+      '4':
+        material: BONE
+        buy: 24
+      '5':
+        material: BREEZE_ROD
+        buy: 300
+      '6':
+        material: ENDER_PEARL
+        buy: 60
+      '7':
+        material: FEATHER
+        buy: 18
+      '8':
+        material: FERMENTED_SPIDER_EYE
+        buy: 36
+      '9':
+        material: GHAST_TEAR
+        buy: 450
+      '10':
+        material: GUNPOWDER
+        buy: 24
+      '12':
+        material: MAGMA_CREAM
+        buy: 60
+      '13':
+        material: NAUTILUS_SHELL
+        buy: 1200
+      '14':
+        material: PHANTOM_MEMBRANE
+        buy: 360
+      '15':
+        material: RABBIT_FOOT
+        buy: 240
+      '16':
+        material: RABBIT_HIDE
+        buy: 60
+      '17':
+        material: ROTTEN_FLESH
+        buy: 18
+      '18':
+        material: SLIME_BALL
+        buy: 105
+      '19':
+        material: SPIDER_EYE
+        buy: 18
+      '20':
+        material: STRING
+        buy: 18

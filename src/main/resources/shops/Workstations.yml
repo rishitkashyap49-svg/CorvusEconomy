@@ -1,0 +1,51 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: BARREL
+        buy: 48
+        sell: 7.2
+      '2':
+        material: BLAST_FURNACE
+        buy: 180
+        sell: 9
+      '3':
+        material: BREWING_STAND
+        buy: 90
+        sell: 13.5
+      '4':
+        material: CARTOGRAPHY_TABLE
+        buy: 75
+        sell: 11.25
+      '5':
+        material: COMPOSTER
+        buy: 75
+        sell: 11.25
+      '6':
+        material: FLETCHING_TABLE
+        buy: 54
+        sell: 8.1
+      '7':
+        material: GRINDSTONE
+        buy: 90
+        sell: 13.5
+      '8':
+        material: LECTERN
+        buy: 120
+        sell: 18
+      '9':
+        material: LOOM
+        buy: 45
+        sell: 6.75
+      '10':
+        material: SMITHING_TABLE
+        buy: 156
+        sell: 7.8
+      '11':
+        material: SMOKER
+        buy: 75
+        sell: 11.25
+      '12':
+        material: STONECUTTER
+        buy: 90
+        sell: 4.5

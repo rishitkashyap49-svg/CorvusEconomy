@@ -1,0 +1,2149 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: ACACIA_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '2':
+        material: ACACIA_DOOR
+        buy: 10.5
+        sell: 0.63
+      '3':
+        material: ACACIA_FENCE
+        buy: 7.5
+        sell: 0.45
+      '4':
+        material: ACACIA_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '5':
+        material: ACACIA_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '6':
+        material: ACACIA_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '7':
+        material: ACTIVATOR_RAIL
+        buy: 390
+        sell: 19.5
+      '8':
+        material: ALLIUM
+        buy: 12
+        sell: 0.72
+      '9':
+        material: AMETHYST_CLUSTER
+        buy: 120
+        sell: 18
+      '10':
+        material: ANDESITE_WALL
+        buy: 9
+        sell: 0.54
+      '11':
+        material: ARMADILLO_SCUTE
+        buy: 360
+        sell: 54
+      '12':
+        material: ARMOR_STAND
+        buy: 240
+        sell: 36
+      '13':
+        material: BAMBOO_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '14':
+        material: BAMBOO_DOOR
+        buy: 10.5
+        sell: 0.63
+      '15':
+        material: BAMBOO_FENCE
+        buy: 7.5
+        sell: 0.45
+      '16':
+        material: BAMBOO_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '17':
+        material: BAMBOO_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '18':
+        material: BAMBOO_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '19':
+        material: BIRCH_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '20':
+        material: BIRCH_DOOR
+        buy: 10.5
+        sell: 0.63
+      '21':
+        material: BIRCH_FENCE
+        buy: 7.5
+        sell: 0.45
+      '22':
+        material: BIRCH_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '23':
+        material: BIRCH_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '24':
+        material: BIRCH_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '25':
+        material: BLACK_BANNER
+        buy: 150
+        sell: 22.5
+      '26':
+        material: BLACK_BED
+        buy: 90
+        sell: 13.5
+      '27':
+        material: BLACK_CARPET
+        buy: 15.9
+        sell: 0.95
+      '28':
+        material: BLACK_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '29':
+        material: BLACK_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '30':
+        material: BLACK_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '31':
+        material: BLACK_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '32':
+        material: BLACK_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '33':
+        material: BLACK_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '34':
+        material: BLACKSTONE_WALL
+        buy: 12
+        sell: 0.72
+      '35':
+        material: BLUE_BANNER
+        buy: 150
+        sell: 22.5
+      '36':
+        material: BLUE_BED
+        buy: 90
+        sell: 13.5
+      '37':
+        material: BLUE_CARPET
+        buy: 15.9
+        sell: 0.95
+      '38':
+        material: BLUE_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '39':
+        material: BLUE_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '40':
+        material: BLUE_ICE
+        buy: 330
+        sell: 16.5
+      '41':
+        material: BLUE_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '42':
+        material: BLUE_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '43':
+        material: BLUE_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '44':
+        material: BLUE_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '45':
+        material: BONE_BLOCK
+        buy: 81
+        sell: 4.05
+  page2:
+    items:
+      '46':
+        material: BONE_MEAL
+        buy: 9
+        sell: 0.45
+      '47':
+        material: BOOK
+        buy: 75
+        sell: 11.25
+      '48':
+        material: BOW
+        buy: 60
+        sell: 9
+      '49':
+        material: BOWL
+        buy: 9
+        sell: 0.54
+      '50':
+        material: BRICK
+        buy: 15
+        sell: 0.9
+      '51':
+        material: BRICK_WALL
+        buy: 15
+        sell: 0.9
+      '52':
+        material: BROWN_BANNER
+        buy: 150
+        sell: 22.5
+      '53':
+        material: BROWN_BED
+        buy: 90
+        sell: 13.5
+      '54':
+        material: BROWN_CARPET
+        buy: 15.9
+        sell: 0.95
+      '55':
+        material: BROWN_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '56':
+        material: BROWN_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '57':
+        material: BROWN_MUSHROOM_BLOCK
+        buy: 15
+        sell: 0.9
+      '58':
+        material: BROWN_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '59':
+        material: BROWN_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '60':
+        material: BROWN_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '61':
+        material: BROWN_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '62':
+        material: BUCKET
+        buy: 330
+        sell: 16.5
+      '63':
+        material: BUNDLE
+        buy: 225
+        sell: 33.75
+      '64':
+        material: CARVED_PUMPKIN
+        buy: 24
+        sell: 1.44
+      '65':
+        material: CHAINMAIL_BOOTS
+        buy: 330
+        sell: 16.5
+      '66':
+        material: CHAINMAIL_CHESTPLATE
+        buy: 390
+        sell: 19.5
+      '67':
+        material: CHAINMAIL_HELMET
+        buy: 240
+        sell: 12
+      '68':
+        material: CHAINMAIL_LEGGINGS
+        buy: 360
+        sell: 18
+      '69':
+        material: CHARCOAL
+        buy: 30
+        sell: 1.8
+      '70':
+        material: CHEST
+        buy: 48
+        sell: 7.2
+      '71':
+        material: CHEST_MINECART
+        buy: 570
+        sell: 28.5
+      '72':
+        material: CHISELED_DEEPSLATE
+        buy: 18
+        sell: 1.08
+      '73':
+        material: CHISELED_NETHER_BRICKS
+        buy: 24
+        sell: 1.44
+      '74':
+        material: CHISELED_POLISHED_BLACKSTONE
+        buy: 18
+        sell: 1.08
+      '75':
+        material: CHISELED_QUARTZ_BLOCK
+        buy: 36
+        sell: 5.4
+      '76':
+        material: CHISELED_RED_SANDSTONE
+        buy: 24
+        sell: 1.44
+      '77':
+        material: CHISELED_SANDSTONE
+        buy: 24
+        sell: 1.44
+      '78':
+        material: CHISELED_STONE_BRICKS
+        buy: 18
+        sell: 1.08
+      '79':
+        material: CLAY_BALL
+        buy: 9
+        sell: 0.45
+      '80':
+        material: COAL_ORE
+        buy: 42
+        sell: 6.3
+      '81':
+        material: COARSE_DIRT
+        buy: 6
+        sell: 0.3
+      '82':
+        material: COBBLED_DEEPSLATE_WALL
+        buy: 6
+        sell: 0.36
+      '83':
+        material: COBBLESTONE_WALL
+        buy: 6
+        sell: 0.36
+      '84':
+        material: COD
+        buy: 18
+        sell: 1.08
+      '85':
+        material: CONDUIT
+        buy: 7500
+        sell: 375
+      '86':
+        material: COOKED_COD
+        buy: 30
+        sell: 1.8
+      '87':
+        material: COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '88':
+        material: COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '89':
+        material: COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '90':
+        material: CRACKED_DEEPSLATE_BRICKS
+        buy: 18
+        sell: 1.08
+  page3:
+    items:
+      '91':
+        material: CRACKED_DEEPSLATE_TILES
+        buy: 18
+        sell: 1.08
+      '92':
+        material: CRACKED_NETHER_BRICKS
+        buy: 24
+        sell: 1.44
+      '93':
+        material: CRACKED_POLISHED_BLACKSTONE_BRICKS
+        buy: 18
+        sell: 1.08
+      '94':
+        material: CRACKED_STONE_BRICKS
+        buy: 18
+        sell: 1.08
+      '95':
+        material: CRAFTING_TABLE
+        buy: 24
+        sell: 1.44
+      '96':
+        material: CREEPER_HEAD
+        buy: 750
+        sell: 112.5
+      '97':
+        material: CRIMSON_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '98':
+        material: CRIMSON_DOOR
+        buy: 10.5
+        sell: 0.63
+      '99':
+        material: CRIMSON_FENCE
+        buy: 7.5
+        sell: 0.45
+      '100':
+        material: CRIMSON_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '101':
+        material: CRIMSON_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '102':
+        material: CRIMSON_ROOTS
+        buy: 12
+        sell: 0.72
+      '103':
+        material: CRIMSON_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '104':
+        material: CROSSBOW
+        buy: 360
+        sell: 54
+      '105':
+        material: CUT_COPPER
+        buy: 324
+        sell: 48.6
+      '106':
+        material: CUT_COPPER_SLAB
+        buy: 162
+        sell: 24.3
+      '107':
+        material: CUT_COPPER_STAIRS
+        buy: 324
+        sell: 48.6
+      '108':
+        material: CUT_RED_SANDSTONE
+        buy: 24
+        sell: 1.44
+      '109':
+        material: CUT_RED_SANDSTONE_SLAB
+        buy: 12
+        sell: 0.72
+      '110':
+        material: CUT_SANDSTONE
+        buy: 24
+        sell: 1.44
+      '111':
+        material: CUT_SANDSTONE_SLAB
+        buy: 12
+        sell: 0.72
+      '112':
+        material: CYAN_BANNER
+        buy: 150
+        sell: 22.5
+      '113':
+        material: CYAN_BED
+        buy: 90
+        sell: 13.5
+      '114':
+        material: CYAN_CARPET
+        buy: 15.9
+        sell: 0.95
+      '115':
+        material: CYAN_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '116':
+        material: CYAN_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '117':
+        material: CYAN_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '118':
+        material: CYAN_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '119':
+        material: CYAN_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '120':
+        material: CYAN_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '121':
+        material: DANDELION
+        buy: 12
+        sell: 0.72
+      '122':
+        material: DARK_OAK_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '123':
+        material: DARK_OAK_DOOR
+        buy: 10.5
+        sell: 0.63
+      '124':
+        material: DARK_OAK_FENCE
+        buy: 7.5
+        sell: 0.45
+      '125':
+        material: DARK_OAK_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '126':
+        material: DARK_OAK_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '127':
+        material: DARK_OAK_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '128':
+        material: DEAD_BUSH
+        buy: 6
+        sell: 0.36
+      '129':
+        material: DEEPSLATE_BRICK_SLAB
+        buy: 9
+        sell: 0.54
+      '130':
+        material: DEEPSLATE_BRICK_STAIRS
+        buy: 18
+        sell: 1.08
+      '131':
+        material: DEEPSLATE_BRICK_WALL
+        buy: 18
+        sell: 1.08
+      '132':
+        material: DEEPSLATE_BRICKS
+        buy: 18
+        sell: 1.08
+      '133':
+        material: DEEPSLATE_COAL_ORE
+        buy: 48
+        sell: 7.2
+      '134':
+        material: DEEPSLATE_COPPER_ORE
+        buy: 33
+        sell: 4.95
+      '135':
+        material: DEEPSLATE_DIAMOND_ORE
+        buy: 990
+        sell: 198
+  page4:
+    items:
+      '136':
+        material: DEEPSLATE_EMERALD_ORE
+        buy: 390
+        sell: 58.5
+      '137':
+        material: DEEPSLATE_GOLD_ORE
+        buy: 189
+        sell: 28.35
+      '138':
+        material: DEEPSLATE_IRON_ORE
+        buy: 108
+        sell: 16.2
+      '139':
+        material: DEEPSLATE_LAPIS_ORE
+        buy: 36
+        sell: 5.4
+      '140':
+        material: DEEPSLATE_REDSTONE_ORE
+        buy: 30
+        sell: 1.8
+      '141':
+        material: DEEPSLATE_TILE_WALL
+        buy: 18
+        sell: 1.08
+      '142':
+        material: DETECTOR_RAIL
+        buy: 390
+        sell: 19.5
+      '143':
+        material: DIAMOND_AXE
+        buy: 1800
+        sell: 270
+      '144':
+        material: DIAMOND_BOOTS
+        buy: 3600
+        sell: 540
+      '145':
+        material: DIAMOND_CHESTPLATE
+        buy: 7200
+        sell: 1080
+      '146':
+        material: DIAMOND_HELMET
+        buy: 4500
+        sell: 675
+      '147':
+        material: DIAMOND_HOE
+        buy: 900
+        sell: 135
+      '148':
+        material: DIAMOND_HORSE_ARMOR
+        buy: 2700
+        sell: 405
+      '149':
+        material: DIAMOND_LEGGINGS
+        buy: 6300
+        sell: 945
+      '150':
+        material: DIAMOND_ORE
+        buy: 960
+        sell: 192
+      '151':
+        material: DIAMOND_PICKAXE
+        buy: 1800
+        sell: 270
+      '152':
+        material: DIAMOND_SHOVEL
+        buy: 900
+        sell: 135
+      '153':
+        material: DIAMOND_SWORD
+        buy: 1800
+        sell: 270
+      '154':
+        material: DIORITE_WALL
+        buy: 9
+        sell: 0.54
+      '155':
+        material: DISC_FRAGMENT
+        buy: 360
+        sell: 36
+      '156':
+        material: DRAGON_BREATH
+        buy: 900
+        sell: 135
+      '158':
+        material: DRAGON_HEAD
+        buy: 18000
+        sell: 2700
+      '159':
+        material: DRIED_KELP
+        buy: 9
+        sell: 0.45
+      '160':
+        material: DRIED_KELP_BLOCK
+        buy: 81
+        sell: 4.05
+      '161':
+        material: ECHO_SHARD
+        buy: 900
+        sell: 90
+      '162':
+        material: EMERALD_ORE
+        buy: 390
+        sell: 58.5
+      '163':
+        material: ENCHANTED_GOLDEN_APPLE
+        buy: 3600
+      '164':
+        material: ENCHANTING_TABLE
+        buy: 1740
+        sell: 261
+      '165':
+        material: END_CRYSTAL
+        buy: 105
+        sell: 15.75
+      '166':
+        material: END_STONE_BRICK_WALL
+        buy: 30
+        sell: 1.8
+      '167':
+        material: EXPOSED_COPPER
+        buy: 324
+        sell: 48.6
+      '168':
+        material: EXPOSED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '169':
+        material: EXPOSED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '170':
+        material: EXPOSED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '171':
+        material: EXPOSED_CUT_COPPER
+        buy: 324
+        sell: 48.6
+      '172':
+        material: EXPOSED_CUT_COPPER_SLAB
+        buy: 162
+        sell: 24.3
+      '173':
+        material: EXPOSED_CUT_COPPER_STAIRS
+        buy: 324
+        sell: 48.6
+      '174':
+        material: FERN
+        buy: 6
+        sell: 0.36
+      '175':
+        material: FIRE_CHARGE
+        buy: 210
+        sell: 31.5
+      '176':
+        material: FIREWORK_ROCKET
+        buy: 75
+        sell: 3.75
+      '177':
+        material: FIREWORK_STAR
+        buy: 45
+        sell: 6.75
+      '178':
+        material: FISHING_ROD
+        buy: 180
+        sell: 27
+      '179':
+        material: FLINT
+        buy: 66
+        sell: 9.9
+      '180':
+        material: FLINT_AND_STEEL
+        buy: 300
+        sell: 15
+  page5:
+    items:
+      '181':
+        material: FURNACE
+        buy: 30
+        sell: 1.8
+      '182':
+        material: FURNACE_MINECART
+        buy: 570
+        sell: 28.5
+      '183':
+        material: GILDED_BLACKSTONE
+        buy: 30
+        sell: 1.8
+      '184':
+        material: GLASS_BOTTLE
+        buy: 12
+        sell: 0.72
+      '185':
+        material: GLOW_ITEM_FRAME
+        buy: 120
+        sell: 18
+      '186':
+        material: GOLD_NUGGET
+        buy: 24
+        sell: 1.2
+      '187':
+        material: GOLD_ORE
+        buy: 180
+        sell: 27
+      '188':
+        material: GOLDEN_APPLE
+        buy: 270
+        sell: 40.5
+      '189':
+        material: GOLDEN_AXE
+        buy: 450
+        sell: 22.5
+      '190':
+        material: GOLDEN_BOOTS
+        buy: 840
+        sell: 42
+      '191':
+        material: GOLDEN_CHESTPLATE
+        buy: 1680
+        sell: 84
+      '192':
+        material: GOLDEN_HELMET
+        buy: 1050
+        sell: 52.5
+      '193':
+        material: GOLDEN_HOE
+        buy: 225
+        sell: 11.25
+      '194':
+        material: GOLDEN_HORSE_ARMOR
+        buy: 1800
+        sell: 90
+      '195':
+        material: GOLDEN_LEGGINGS
+        buy: 1470
+        sell: 73.5
+      '196':
+        material: GOLDEN_PICKAXE
+        buy: 450
+        sell: 22.5
+      '197':
+        material: GOLDEN_SHOVEL
+        buy: 225
+        sell: 11.25
+      '198':
+        material: GOLDEN_SWORD
+        buy: 450
+        sell: 22.5
+      '199':
+        material: GRANITE_WALL
+        buy: 9
+        sell: 0.54
+      '200':
+        material: SHORT_GRASS
+        buy: 6
+        sell: 0.36
+      '201':
+        material: GRAY_BANNER
+        buy: 150
+        sell: 22.5
+      '202':
+        material: GRAY_BED
+        buy: 90
+        sell: 13.5
+      '203':
+        material: GRAY_CARPET
+        buy: 15.9
+        sell: 0.95
+      '204':
+        material: GRAY_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '205':
+        material: GRAY_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '206':
+        material: GRAY_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '207':
+        material: GRAY_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '208':
+        material: GRAY_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '209':
+        material: GRAY_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '210':
+        material: GREEN_BANNER
+        buy: 150
+        sell: 22.5
+      '211':
+        material: GREEN_BED
+        buy: 90
+        sell: 13.5
+      '212':
+        material: GREEN_CARPET
+        buy: 15.9
+        sell: 0.95
+      '213':
+        material: GREEN_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '214':
+        material: GREEN_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '215':
+        material: GREEN_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '216':
+        material: GREEN_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '217':
+        material: GREEN_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '218':
+        material: GREEN_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '219':
+        material: HANGING_ROOTS
+        buy: 6
+        sell: 0.36
+      '220':
+        material: HEART_OF_THE_SEA
+        buy: 15000
+        sell: 1500
+      '221':
+        material: HOPPER_MINECART
+        buy: 570
+        sell: 28.5
+      '222':
+        material: ICE
+        buy: 18
+        sell: 0.9
+      '223':
+        material: IRON_AXE
+        buy: 270
+        sell: 13.5
+      '224':
+        material: IRON_BARS
+        buy: 105
+        sell: 5.25
+      '225':
+        material: IRON_BOOTS
+        buy: 480
+        sell: 24
+  page6:
+    items:
+      '226':
+        material: IRON_CHESTPLATE
+        buy: 960
+        sell: 48
+      '227':
+        material: IRON_HELMET
+        buy: 600
+        sell: 30
+      '228':
+        material: IRON_HOE
+        buy: 135
+        sell: 6.75
+      '229':
+        material: IRON_HORSE_ARMOR
+        buy: 1080
+        sell: 54
+      '230':
+        material: IRON_LEGGINGS
+        buy: 840
+        sell: 42
+      '231':
+        material: IRON_NUGGET
+        buy: 13.5
+        sell: 0.68
+      '232':
+        material: IRON_ORE
+        buy: 102
+        sell: 15.3
+      '233':
+        material: IRON_PICKAXE
+        buy: 270
+        sell: 13.5
+      '234':
+        material: IRON_SHOVEL
+        buy: 135
+        sell: 6.75
+      '235':
+        material: IRON_SWORD
+        buy: 270
+        sell: 13.5
+      '236':
+        material: ITEM_FRAME
+        buy: 36
+        sell: 5.4
+      '237':
+        material: JUNGLE_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '238':
+        material: JUNGLE_DOOR
+        buy: 10.5
+        sell: 0.63
+      '239':
+        material: JUNGLE_FENCE
+        buy: 7.5
+        sell: 0.45
+      '240':
+        material: JUNGLE_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '241':
+        material: JUNGLE_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '242':
+        material: JUNGLE_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '243':
+        material: LADDER
+        buy: 6
+        sell: 0.36
+      '244':
+        material: LAPIS_ORE
+        buy: 36
+        sell: 5.4
+      '245':
+        material: LARGE_AMETHYST_BUD
+        buy: 42
+        sell: 6.3
+      '246':
+        material: LARGE_FERN
+        buy: 9
+        sell: 0.54
+      '247':
+        material: LEATHER_BOOTS
+        buy: 96
+        sell: 4.8
+      '248':
+        material: LEATHER_CHESTPLATE
+        buy: 192
+        sell: 9.6
+      '249':
+        material: LEATHER_HELMET
+        buy: 120
+        sell: 6
+      '250':
+        material: LEATHER_HORSE_ARMOR
+        buy: 30
+        sell: 1.5
+      '251':
+        material: LEATHER_LEGGINGS
+        buy: 168
+        sell: 8.4
+      '252':
+        material: LIGHT_BLUE_BANNER
+        buy: 150
+        sell: 22.5
+      '253':
+        material: LIGHT_BLUE_BED
+        buy: 90
+        sell: 13.5
+      '254':
+        material: LIGHT_BLUE_CARPET
+        buy: 15.9
+        sell: 0.95
+      '255':
+        material: LIGHT_BLUE_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '256':
+        material: LIGHT_BLUE_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '257':
+        material: LIGHT_BLUE_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '258':
+        material: LIGHT_BLUE_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '259':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '260':
+        material: LIGHT_BLUE_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '261':
+        material: LIGHT_GRAY_BANNER
+        buy: 150
+        sell: 22.5
+      '262':
+        material: LIGHT_GRAY_BED
+        buy: 90
+        sell: 13.5
+      '263':
+        material: LIGHT_GRAY_CARPET
+        buy: 15.9
+        sell: 0.95
+      '264':
+        material: LIGHT_GRAY_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '265':
+        material: LIGHT_GRAY_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '266':
+        material: LIGHT_GRAY_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '267':
+        material: LIGHT_GRAY_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '268':
+        material: LIGHT_GRAY_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '269':
+        material: LIGHT_GRAY_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '270':
+        material: LIME_BANNER
+        buy: 150
+        sell: 22.5
+  page7:
+    items:
+      '271':
+        material: LIME_BED
+        buy: 90
+        sell: 13.5
+      '272':
+        material: LIME_CARPET
+        buy: 15.9
+        sell: 0.95
+      '273':
+        material: LIME_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '274':
+        material: LIME_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '275':
+        material: LIME_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '276':
+        material: LIME_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '277':
+        material: LIME_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '278':
+        material: LIME_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '279':
+        material: MACE
+        buy: 15000
+        sell: 750
+      '280':
+        material: MAGENTA_BANNER
+        buy: 150
+        sell: 22.5
+      '281':
+        material: MAGENTA_BED
+        buy: 90
+        sell: 13.5
+      '282':
+        material: MAGENTA_CARPET
+        buy: 15.9
+        sell: 0.95
+      '283':
+        material: MAGENTA_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '284':
+        material: MAGENTA_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '285':
+        material: MAGENTA_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '286':
+        material: MAGENTA_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '287':
+        material: MAGENTA_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '288':
+        material: MAGENTA_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '289':
+        material: MEDIUM_AMETHYST_BUD
+        buy: 30
+        sell: 1.8
+      '290':
+        material: MILK_BUCKET
+        buy: 42
+      '291':
+        material: MINECART
+        buy: 390
+        sell: 19.5
+      '292':
+        material: MOSS_CARPET
+        buy: 12
+        sell: 0.72
+      '293':
+        material: MOSSY_COBBLESTONE_WALL
+        buy: 12
+        sell: 0.72
+      '294':
+        material: MOSSY_STONE_BRICK_WALL
+        buy: 18
+        sell: 1.08
+      '295':
+        material: MUSHROOM_STEM
+        buy: 12
+        sell: 0.72
+      '296':
+        material: MUSHROOM_STEW
+        buy: 54
+        sell: 8.1
+      '297':
+        material: NETHER_BRICK
+        buy: 15
+        sell: 0.9
+      '298':
+        material: NETHER_BRICK_FENCE
+        buy: 18
+        sell: 1.08
+      '299':
+        material: NETHER_BRICK_WALL
+        buy: 15
+        sell: 0.9
+      '300':
+        material: NETHER_GOLD_ORE
+        buy: 75
+        sell: 11.25
+      '301':
+        material: NETHER_QUARTZ_ORE
+        buy: 54
+        sell: 8.1
+      '302':
+        material: NETHER_SPROUTS
+        buy: 9
+        sell: 0.54
+      '303':
+        material: NETHER_WART_BLOCK
+        buy: 162
+        sell: 8.1
+      '304':
+        material: NETHERITE_AXE
+        buy: 34200
+        sell: 5130
+      '305':
+        material: NETHERITE_BOOTS
+        buy: 36000
+        sell: 5400
+      '306':
+        material: NETHERITE_CHESTPLATE
+        buy: 41700
+        sell: 6255
+      '307':
+        material: NETHERITE_HELMET
+        buy: 37500
+        sell: 5625
+      '308':
+        material: NETHERITE_HOE
+        buy: 34200
+        sell: 5130
+      '309':
+        material: NETHERITE_LEGGINGS
+        buy: 39900
+        sell: 5985
+      '310':
+        material: NETHERITE_PICKAXE
+        buy: 34200
+        sell: 5130
+      '311':
+        material: NETHERITE_SCRAP
+        buy: 7500
+        sell: 1125
+      '312':
+        material: NETHERITE_SHOVEL
+        buy: 34200
+        sell: 5130
+      '313':
+        material: NETHERITE_SWORD
+        buy: 34200
+        sell: 5130
+      '314':
+        material: OAK_DOOR
+        buy: 10.5
+        sell: 0.63
+      '315':
+        material: OAK_FENCE
+        buy: 7.5
+        sell: 0.45
+  page8:
+    items:
+      '316':
+        material: OAK_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '318':
+        material: ORANGE_BANNER
+        buy: 150
+        sell: 22.5
+      '319':
+        material: ORANGE_BED
+        buy: 90
+        sell: 13.5
+      '320':
+        material: ORANGE_CARPET
+        buy: 15.9
+        sell: 0.95
+      '321':
+        material: ORANGE_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '322':
+        material: ORANGE_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '323':
+        material: ORANGE_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '324':
+        material: ORANGE_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '325':
+        material: ORANGE_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '326':
+        material: ORANGE_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '327':
+        material: OXIDIZED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '328':
+        material: OXIDIZED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '329':
+        material: OXIDIZED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '330':
+        material: OXIDIZED_CUT_COPPER
+        buy: 324
+        sell: 48.6
+      '331':
+        material: OXIDIZED_CUT_COPPER_SLAB
+        buy: 162
+        sell: 24.3
+      '332':
+        material: OXIDIZED_CUT_COPPER_STAIRS
+        buy: 324
+        sell: 48.6
+      '333':
+        material: PAINTING
+        buy: 90
+        sell: 13.5
+      '334':
+        material: PAPER
+        buy: 3
+        sell: 0.15
+      '335':
+        material: PIGLIN_HEAD
+        buy: 750
+        sell: 112.5
+      '336':
+        material: PINK_BANNER
+        buy: 150
+        sell: 22.5
+      '337':
+        material: PINK_BED
+        buy: 90
+        sell: 13.5
+      '338':
+        material: PINK_CARPET
+        buy: 15.9
+        sell: 0.95
+      '339':
+        material: PINK_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '340':
+        material: PINK_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '341':
+        material: PINK_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '342':
+        material: PINK_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '343':
+        material: PINK_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '344':
+        material: PINK_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '345':
+        material: POISONOUS_POTATO
+        buy: 9
+        sell: 0.54
+      '346':
+        material: POLISHED_BASALT
+        buy: 18
+        sell: 1.08
+      '347':
+        material: POLISHED_BLACKSTONE_BRICK_WALL
+        buy: 18
+        sell: 1.08
+      '348':
+        material: POLISHED_BLACKSTONE_BUTTON
+        buy: 18
+        sell: 1.08
+      '349':
+        material: POLISHED_BLACKSTONE_PRESSURE_PLATE
+        buy: 36
+        sell: 5.4
+      '350':
+        material: POLISHED_BLACKSTONE_WALL
+        buy: 18
+        sell: 1.08
+      '351':
+        material: POLISHED_DEEPSLATE
+        buy: 18
+        sell: 1.08
+      '352':
+        material: POLISHED_DEEPSLATE_SLAB
+        buy: 9
+        sell: 0.54
+      '353':
+        material: POLISHED_DEEPSLATE_STAIRS
+        buy: 18
+        sell: 1.08
+      '354':
+        material: POLISHED_DEEPSLATE_WALL
+        buy: 18
+        sell: 1.08
+      '355':
+        material: POLISHED_TUFF_WALL
+        buy: 18
+        sell: 1.08
+      '356':
+        material: POPPED_CHORUS_FRUIT
+        buy: 24
+        sell: 1.44
+      '357':
+        material: POWERED_RAIL
+        buy: 390
+        sell: 19.5
+      '358':
+        material: PRISMARINE_CRYSTALS
+        buy: 24
+        sell: 1.2
+      '359':
+        material: PRISMARINE_SHARD
+        buy: 18
+        sell: 0.9
+      '360':
+        material: PRISMARINE_WALL
+        buy: 30
+        sell: 1.8
+  page9:
+    items:
+      '361':
+        material: PUFFERFISH
+        buy: 18
+        sell: 1.08
+      '362':
+        material: PUMPKIN_PIE
+        buy: 42
+        sell: 1.2
+      '363':
+        material: PURPLE_BANNER
+        buy: 150
+        sell: 22.5
+      '364':
+        material: PURPLE_BED
+        buy: 90
+        sell: 13.5
+      '365':
+        material: PURPLE_CARPET
+        buy: 15.9
+        sell: 0.95
+      '366':
+        material: PURPLE_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '367':
+        material: PURPLE_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '368':
+        material: PURPLE_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '369':
+        material: PURPLE_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '370':
+        material: PURPLE_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '371':
+        material: PURPLE_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '372':
+        material: PURPUR_PILLAR
+        buy: 30
+        sell: 1.8
+      '373':
+        material: QUARTZ_PILLAR
+        buy: 36
+        sell: 5.4
+      '374':
+        material: RABBIT_STEW
+        buy: 54
+        sell: 8.1
+      '375':
+        material: RAIL
+        buy: 90
+        sell: 4.5
+      '376':
+        material: RAW_COPPER
+        buy: 24
+        sell: 1.44
+      '377':
+        material: RAW_COPPER_BLOCK
+        buy: 216
+        sell: 12.96
+      '378':
+        material: RAW_GOLD
+        buy: 165
+        sell: 8.25
+      '379':
+        material: RAW_GOLD_BLOCK
+        buy: 1485
+        sell: 74.25
+      '380':
+        material: RAW_IRON
+        buy: 90
+        sell: 4.5
+      '381':
+        material: RAW_IRON_BLOCK
+        buy: 810
+        sell: 40.5
+      '382':
+        material: RED_BANNER
+        buy: 150
+        sell: 22.5
+      '383':
+        material: RED_CARPET
+        buy: 15.9
+        sell: 0.95
+      '384':
+        material: RED_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '385':
+        material: RED_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '386':
+        material: RED_MUSHROOM_BLOCK
+        buy: 15
+        sell: 0.9
+      '387':
+        material: RED_NETHER_BRICK_WALL
+        buy: 24
+        sell: 1.44
+      '388':
+        material: RED_SANDSTONE_WALL
+        buy: 24
+        sell: 1.44
+      '389':
+        material: RED_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '390':
+        material: RED_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '391':
+        material: RED_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '392':
+        material: RED_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '393':
+        material: REDSTONE_ORE
+        buy: 30
+        sell: 1.8
+      '394':
+        material: ROSE_BUSH
+        buy: 12
+        sell: 0.72
+      '395':
+        material: SALMON
+        buy: 18
+        sell: 1.08
+      '396':
+        material: SANDSTONE_WALL
+        buy: 24
+        sell: 1.44
+      '397':
+        material: SCULK_VEIN
+        buy: 6
+        sell: 0.36
+      '398':
+        material: TURTLE_SCUTE
+        buy: 180
+        sell: 27
+      '399':
+        material: SEA_PICKLE
+        buy: 9
+        sell: 0.54
+      '400':
+        material: SEAGRASS
+        buy: 6
+        sell: 0.3
+      '401':
+        material: SHEARS
+        buy: 270
+        sell: 13.5
+      '402':
+        material: SHIELD
+        buy: 225
+        sell: 11.25
+      '403':
+        material: SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '404':
+        material: SKELETON_SKULL
+        buy: 750
+        sell: 112.5
+      '405':
+        material: SMALL_AMETHYST_BUD
+        buy: 18
+        sell: 1.08
+  page10:
+    items:
+      '406':
+        material: SMOOTH_BASALT
+        buy: 9
+        sell: 0.54
+      '407':
+        material: SMOOTH_QUARTZ
+        buy: 24
+        sell: 1.44
+      '408':
+        material: SMOOTH_QUARTZ_SLAB
+        buy: 12
+        sell: 0.72
+      '409':
+        material: SMOOTH_QUARTZ_STAIRS
+        buy: 24
+        sell: 1.44
+      '410':
+        material: SMOOTH_STONE
+        buy: 18
+        sell: 1.08
+      '411':
+        material: SMOOTH_STONE_SLAB
+        buy: 9
+        sell: 0.54
+      '412':
+        material: SOUL_SOIL
+        buy: 12
+        sell: 0.6
+      '413':
+        material: SOUL_TORCH
+        buy: 15
+        sell: 0.9
+      '414':
+        material: SPECTRAL_ARROW
+        buy: 210
+        sell: 31.5
+      '415':
+        material: SPRUCE_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '416':
+        material: SPRUCE_DOOR
+        buy: 10.5
+        sell: 0.63
+      '417':
+        material: SPRUCE_FENCE
+        buy: 7.5
+        sell: 0.45
+      '418':
+        material: SPRUCE_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '419':
+        material: SPRUCE_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '420':
+        material: SPRUCE_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '421':
+        material: STICK
+        buy: 3
+        sell: 0.18
+      '422':
+        material: STONE_AXE
+        buy: 45
+        sell: 2.25
+      '423':
+        material: STONE_BRICK_WALL
+        buy: 18
+        sell: 1.08
+      '424':
+        material: STONE_HOE
+        buy: 45
+        sell: 2.25
+      '425':
+        material: STONE_PICKAXE
+        buy: 45
+        sell: 2.25
+      '426':
+        material: STONE_SHOVEL
+        buy: 45
+        sell: 2.25
+      '427':
+        material: STONE_SWORD
+        buy: 45
+        sell: 2.25
+      '428':
+        material: STRIPPED_ACACIA_LOG
+        buy: 21
+        sell: 1.26
+      '429':
+        material: STRIPPED_ACACIA_WOOD
+        buy: 27
+        sell: 1.62
+      '430':
+        material: STRIPPED_BIRCH_LOG
+        buy: 21
+        sell: 1.26
+      '431':
+        material: STRIPPED_BIRCH_WOOD
+        buy: 27
+        sell: 1.62
+      '432':
+        material: STRIPPED_CRIMSON_HYPHAE
+        buy: 27
+        sell: 1.62
+      '433':
+        material: STRIPPED_CRIMSON_STEM
+        buy: 21
+        sell: 1.26
+      '434':
+        material: STRIPPED_DARK_OAK_LOG
+        buy: 21
+        sell: 1.26
+      '435':
+        material: STRIPPED_DARK_OAK_WOOD
+        buy: 27
+        sell: 1.62
+      '436':
+        material: STRIPPED_JUNGLE_LOG
+        buy: 21
+        sell: 1.26
+      '437':
+        material: STRIPPED_JUNGLE_WOOD
+        buy: 27
+        sell: 1.62
+      '438':
+        material: STRIPPED_OAK_LOG
+        buy: 21
+        sell: 1.26
+      '439':
+        material: STRIPPED_OAK_WOOD
+        buy: 27
+        sell: 1.62
+      '440':
+        material: STRIPPED_SPRUCE_LOG
+        buy: 21
+        sell: 1.26
+      '441':
+        material: STRIPPED_SPRUCE_WOOD
+        buy: 27
+        sell: 1.62
+      '442':
+        material: STRIPPED_WARPED_HYPHAE
+        buy: 27
+        sell: 1.62
+      '443':
+        material: STRIPPED_WARPED_STEM
+        buy: 21
+        sell: 1.26
+      '444':
+        material: SUGAR
+        buy: 9
+        sell: 0.45
+      '445':
+        material: SWEET_BERRIES
+        buy: 9
+        sell: 0.54
+      '446':
+        material: TNT_MINECART
+        buy: 450
+      '447':
+        material: TORCH
+        buy: 9
+        sell: 0.54
+      '448':
+        material: TRAPPED_CHEST
+        buy: 75
+        sell: 11.25
+      '450':
+        material: TROPICAL_FISH
+        buy: 18
+        sell: 1.08
+  page11:
+    items:
+      '451':
+        material: TUFF_BRICK_WALL
+        buy: 18
+        sell: 1.08
+      '452':
+        material: TUFF_WALL
+        buy: 9
+        sell: 0.54
+      '453':
+        material: TURTLE_HELMET
+        buy: 1200
+        sell: 180
+      '455':
+        material: WARPED_BUTTON
+        buy: 4.8
+        sell: 0.29
+      '456':
+        material: WARPED_DOOR
+        buy: 10.5
+        sell: 0.63
+      '457':
+        material: WARPED_FENCE
+        buy: 7.5
+        sell: 0.45
+      '458':
+        material: WARPED_FENCE_GATE
+        buy: 12
+        sell: 0.72
+      '459':
+        material: WARPED_PRESSURE_PLATE
+        buy: 9.6
+        sell: 0.58
+      '460':
+        material: WARPED_ROOTS
+        buy: 12
+        sell: 0.72
+      '461':
+        material: WARPED_TRAPDOOR
+        buy: 14.4
+        sell: 0.86
+      '462':
+        material: WARPED_WART_BLOCK
+        buy: 15
+        sell: 0.9
+      '463':
+        material: WAXED_CHISELED_COPPER
+        buy: 330
+        sell: 49.5
+      '464':
+        material: WAXED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '465':
+        material: WAXED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '466':
+        material: WAXED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '467':
+        material: WAXED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '468':
+        material: WAXED_EXPOSED_CHISELED_COPPER
+        buy: 330
+        sell: 49.5
+      '469':
+        material: WAXED_EXPOSED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '470':
+        material: WAXED_EXPOSED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '471':
+        material: WAXED_EXPOSED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '472':
+        material: WAXED_EXPOSED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '473':
+        material: WAXED_OXIDIZED_CHISELED_COPPER
+        buy: 330
+        sell: 49.5
+      '474':
+        material: WAXED_OXIDIZED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '475':
+        material: WAXED_OXIDIZED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '476':
+        material: WAXED_OXIDIZED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '477':
+        material: WAXED_OXIDIZED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '478':
+        material: WAXED_WEATHERED_CHISELED_COPPER
+        buy: 330
+        sell: 49.5
+      '479':
+        material: WAXED_WEATHERED_COPPER_BULB
+        buy: 390
+        sell: 58.5
+      '480':
+        material: WAXED_WEATHERED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '481':
+        material: WAXED_WEATHERED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '482':
+        material: WAXED_WEATHERED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '483':
+        material: WEATHERED_COPPER
+        buy: 324
+        sell: 48.6
+      '484':
+        material: WEATHERED_COPPER_DOOR
+        buy: 216
+        sell: 32.4
+      '485':
+        material: WEATHERED_COPPER_GRATE
+        buy: 324
+        sell: 48.6
+      '486':
+        material: WEATHERED_COPPER_TRAPDOOR
+        buy: 288
+        sell: 43.2
+      '487':
+        material: WEATHERED_CUT_COPPER
+        buy: 324
+        sell: 48.6
+      '488':
+        material: WEATHERED_CUT_COPPER_SLAB
+        buy: 162
+        sell: 24.3
+      '489':
+        material: WEATHERED_CUT_COPPER_STAIRS
+        buy: 324
+        sell: 48.6
+      '490':
+        material: WET_SPONGE
+        buy: 120
+        sell: 18
+      '491':
+        material: WHITE_BANNER
+        buy: 150
+        sell: 22.5
+      '492':
+        material: WHITE_BED
+        buy: 90
+        sell: 13.5
+      '493':
+        material: WHITE_CARPET
+        buy: 15.9
+        sell: 0.95
+      '494':
+        material: WHITE_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '495':
+        material: WHITE_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+  page12:
+    items:
+      '496':
+        material: WHITE_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '497':
+        material: WHITE_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '498':
+        material: WHITE_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '499':
+        material: WHITE_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '500':
+        material: WHITE_TULIP
+        buy: 12
+        sell: 0.72
+      '501':
+        material: WITHER_ROSE
+        buy: 4500
+      '502':
+        material: WITHER_SKELETON_SKULL
+        buy: 9000
+        sell: 1350
+      '503':
+        material: WOLF_ARMOR
+        buy: 5400
+        sell: 810
+      '504':
+        material: WOODEN_AXE
+        buy: 30
+        sell: 1.5
+      '505':
+        material: WOODEN_HOE
+        buy: 30
+        sell: 1.5
+      '506':
+        material: WOODEN_PICKAXE
+        buy: 30
+        sell: 1.5
+      '507':
+        material: WOODEN_SHOVEL
+        buy: 30
+        sell: 1.5
+      '508':
+        material: WOODEN_SWORD
+        buy: 30
+        sell: 1.5
+      '509':
+        material: YELLOW_BANNER
+        buy: 150
+        sell: 22.5
+      '510':
+        material: YELLOW_BED
+        buy: 90
+        sell: 13.5
+      '511':
+        material: YELLOW_CARPET
+        buy: 15.9
+        sell: 0.95
+      '512':
+        material: YELLOW_CONCRETE_POWDER
+        buy: 15
+        sell: 0.75
+      '513':
+        material: YELLOW_GLAZED_TERRACOTTA
+        buy: 36
+        sell: 5.4
+      '514':
+        material: YELLOW_SHULKER_BOX
+        buy: 2490
+        sell: 373.5
+      '515':
+        material: YELLOW_STAINED_GLASS
+        buy: 27
+        sell: 1.62
+      '516':
+        material: YELLOW_STAINED_GLASS_PANE
+        buy: 10.5
+        sell: 0.63
+      '517':
+        material: YELLOW_TERRACOTTA
+        buy: 27
+        sell: 1.62
+      '518':
+        material: ZOMBIE_HEAD
+        buy: 750
+        sell: 112.5
+      '519':
+        material: ACACIA_BOAT
+        buy: 24
+        sell: 1.44
+      '520':
+        material: ACACIA_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '521':
+        material: BAMBOO_CHEST_RAFT
+        buy: 72
+        sell: 10.8
+      '522':
+        material: BAMBOO_RAFT
+        buy: 24
+        sell: 1.44
+      '523':
+        material: BIRCH_BOAT
+        buy: 24
+        sell: 1.44
+      '524':
+        material: BIRCH_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '525':
+        material: CHERRY_BOAT
+        buy: 24
+        sell: 1.44
+      '526':
+        material: CHERRY_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '527':
+        material: DARK_OAK_BOAT
+        buy: 24
+        sell: 1.44
+      '528':
+        material: DARK_OAK_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '529':
+        material: JUNGLE_BOAT
+        buy: 24
+        sell: 1.44
+      '530':
+        material: JUNGLE_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '531':
+        material: MANGROVE_BOAT
+        buy: 24
+        sell: 1.44
+      '532':
+        material: MANGROVE_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '533':
+        material: OAK_BOAT
+        buy: 24
+        sell: 1.44
+      '534':
+        material: OAK_CHEST_BOAT
+        buy: 72
+        sell: 10.8
+      '535':
+        material: SPRUCE_BOAT
+        buy: 24
+        sell: 1.44
+      '536':
+        material: SPRUCE_CHEST_BOAT
+        buy: 72
+        sell: 10.8

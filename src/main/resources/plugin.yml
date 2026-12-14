@@ -1,0 +1,19 @@
+name: CorvusEconomy
+version: 1.0.0
+main: com.corvus.economy.CorvusEconomy
+api-version: '1.21'
+softdepend: [Vault, EssentialsX, Essentials]
+commands:
+  shop:
+    description: Open the Corvus shop
+    usage: /shop
+  ah:
+    description: Open the Corvus auction house
+    usage: /ah [sell <price>|mine|cancel <id>]
+  corvuseconomy:
+    aliases: [ce]
+    description: CorvusEconomy admin commands
+    usage: /ce reload
+permissions:
+  corvuseconomy.admin:
+    default: op
